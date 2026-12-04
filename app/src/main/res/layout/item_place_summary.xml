@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <include
+            android:id="@+id/stat_total"
+            layout="@layout/view_stat_card" />
+
+        <Space
+            android:layout_width="8dp"
+            android:layout_height="1dp" />
+
+        <include
+            android:id="@+id/stat_average"
+            layout="@layout/view_stat_card" />
+
+        <Space
+            android:layout_width="8dp"
+            android:layout_height="1dp" />
+
+        <include
+            android:id="@+id/stat_interval"
+            layout="@layout/view_stat_card" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/compare"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:text="はじめての記録と今を比べる"
+        android:textColor="@color/primary"
+        android:textSize="14sp"
+        app:backgroundTint="@color/primary_light"
+        app:icon="@drawable/ic_compare"
+        app:iconGravity="textStart"
+        app:iconTint="@color/primary"
+        app:shapeAppearanceOverlay="@style/Kirei.Pill" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp"
+        android:text="これまでの掃除後"
+        android:textColor="@color/text_main"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+</LinearLayout>
